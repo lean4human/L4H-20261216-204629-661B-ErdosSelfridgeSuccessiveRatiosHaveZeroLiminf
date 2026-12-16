@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-204629-661B-ErdosSelfridgeSuccessiveRatiosHaveZeroLiminf",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "baa8b66cea072f0b0507e53046c7fd072ffd54b3bc5864102859180d87184632",
+      "source": {
+        "revision": "60cdcc5e977b1d49317bcee385d7589773a616a1",
+        "path": "README.md",
+        "sha256": "02f69bf7031e643b5b025628fc313c10cf6fce95782c204eae2bdc643507be55",
+        "authors": [
+          "E. F. Ecklund Jr.",
+          "Paul Erdős",
+          "J. L. Selfridge"
+        ],
+        "locator": "Printed p. 647 (PDF p. 1), equation (2).",
+        "prior_credit": "Conjecture posed by Ecklund, Erdős, and Selfridge (1974). Printed p. 647 (PDF p. 1), equation (2)."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that $\\displaystyle\\liminf_{k\\to\\infty}\\frac{g(k+1)}{g(k)}=0$?",
+          "title": "Zero lower limit of successive ratios of the Erdős–Selfridge function",
+          "value": "This asks whether arbitrarily late successive ratios can fall below every positive tolerance."
+        },
+        "zh": {
+          "statement": "是否有 $\\displaystyle\\liminf_{k\\to\\infty}\\frac{g(k+1)}{g(k)}=0$？",
+          "title": "Erdős–Selfridge 函数相邻项比值的下极限为零",
+          "value": "这项猜想询问相邻项比值是否在任意靠后的区间里仍能小于任给的正数。"
+        }
+      }
+    }
+  }
 }
